@@ -1,7 +1,4 @@
-d infrastructure Bitwise is pointing to, or is it just another level on the way to something lower?\n\nThat question will get answered by price action, not by commentary. If bitcoin holds above $82,000 and begins to stabilize or bounce in the weeks ahead, Bitwise's call will look prescient, and it will add to the firm's credibility as a voice worth listening to during future drawdowns. If bitcoin breaks meaningfully below that level instead, the \"fire sale\" framing will age as an example of a firm calling a bottom too early, a familiar pattern in every market cycle.\n\nEither way, $82,000 has become a genuinely useful level to watch — not because Bitwise said so, but because a major asset manager choosing to stake its public credibility on that number, during an active drawdown, raises the stakes on whether it holds. The next few weeks of price action will do more to settle this than any further commentary from either side.",
-    "date": "2026-12-07",
-    "category": "Crypto",
-    "image": ""
+ge": ""
   },
   {
     "id": "42fd2ba2-a79a-8107-9ddb-e772b7c3236c",
@@ -114,4 +111,13 @@ d infrastructure Bitwise is pointing to, or is it just another level on the way 
   {
     "id": "41ad2ba2-a79a-813e-b55e-c8bb51fc5a25",
     "title": "Coinbase's Profit Jumped 66% to $719 Million — While Bitcoin Was Crashing",
-    "excerpt": "Coinbase just posted one of its strongest quarters ever — $719 million in net income, up 66% year-over-year, on $1.2 billion in revenue. The twist: it happened while the broader crypto market was heading into one of its roughest stretches of the year, with Bitcoin sliding hard. That disconnect is the real headline. For years, Coinbase's fortunes rose and
+    "excerpt": "Coinbase just posted one of its strongest quarters ever — $719 million in net income, up 66% year-over-year, on $1.2 billion in revenue. The twist: it happened while the broader crypto market was heading into one of its roughest stretches of the year, with Bitcoin sliding hard. That disconnect is the real headline. For years, Coinbase's fortunes rose and fell with token prices, because its revenue came almost entirely from trading fees. This quarter tells a different story: a business increasingly built on subscription revenue and market share rather than pure trading volume. An exchange hitting record profit while the assets it trades get crushed isn't proof crypto is thriving — it's proof Coinbase's business model no longer needs it to be.",
+    "fullText": "",
+    "date": "2026-11-16",
+    "category": "Crypto",
+    "image": ""
+  },
+  {
+    "id": "41ad2ba2-a79a-8126-baac-f2ff1d437236",
+    "title": "The Dow's Best Day of the Year Came Right After Democrats Won Congress",
+    "excerpt": "Democrats swept the House and Senate in Tuesday's midterms, and the Dow responded with its biggest one-day gain of the year — up roughly 1,500 points — while oil prices fell and money rotated out of AI and chip stocks. Wall Street's logic: divided government means fewer sweeping policy changes, and after a year of tariff and AI-spending anxiety, 'l
