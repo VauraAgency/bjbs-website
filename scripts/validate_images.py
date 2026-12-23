@@ -25,6 +25,21 @@ MOJIBAKE = b"\xef\xbf\xbd" * 3       # three consecutive U+FFFD = text-mangled b
 
 errors: list[str] = []
 
+# The articles sync writes feed images as absolute raw GitHub URLs pointing back
+# at this repo. Map those to their path in the checkout so we check the file.
+RAW_PREFIX = "https://raw.githubusercontent.com/vauraagency/bjbs-website/"
+
+
+def to_local_path(ref: str) -> str | None:
+    """Return a repo-relative path for `ref`, or None if it's an external URL."""
+    if ref.lower().startswith(RAW_PREFIX):
+        rest = ref[len(RAW_PREFIX):]
+        _branch, _, path = rest.partition("/")  # drop the branch segment (main, etc.)
+        return path.split("?", 1)[0] or None
+    if "://" in ref or ref.startswith("//"):
+        return None
+    return ref.lstrip("/")
+
 
 def check_file(path: Path) -> None:
     rel = path.relative_to(ROOT)
@@ -70,7 +85,12 @@ def main() -> int:
             continue
         for item in json.loads(feed.read_text()):
             ref = item.get("image")
-            if ref and not (ROOT / ref).exists():
+            if not ref:
+                continue
+            local = to_local_path(ref)
+            if local is None:
+                continue  # external URL we don't host; nothing on disk to check
+            if not (ROOT / local).exists():
                 errors.append(f"{feed.name}: '{item.get('title', '?')}' references missing image {ref}")
 
     if errors:
